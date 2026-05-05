@@ -1,0 +1,12 @@
+body{
+    background:linear-gradient(to left, blue, green);
+        color:gray;
+        text-align: center;
+}
+h2{
+    
+    color:black;
+}
+#aves-1{
+    width:150%;
+}
