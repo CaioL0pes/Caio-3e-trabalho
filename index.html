@@ -3,29 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caio-3e</title>
+    <title>Aves do Brasil</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!--Tags semânticas = header, main, footer-->
-    <!--cabeçalho, principal, rodapé-->
-    <header>
-        <div>
-            <img src="aves-1.jpeg" alt="O Brasil é lar de uma das maiores e mais diversas populações de aves do mundo. Esta impressionante coleção visual captura a vibrante beleza e a elegância de algumas das espécies mais emblemáticas do país. De araras majestosas e tucanos coloridos a tangarás iridescentes, estas imagens revelam a riqueza de cores, formas e comportamentos que tornam a avifauna brasileira tão única e fascinante.">
+    <header class="site-header">
+        <div class="header-content">
+            <div>
+                <h1>Aves do Brasil</h1>
+                <p>Uma viagem visual pelos principais símbolos da avifauna brasileira.</p>
+            </div>
+            <nav>
+                <a href="#sobre">Sobre</a>
+                <a href="#especies">Espécies</a>
+                <a href="#contato">Contato</a>
+            </nav>
         </div>
     </header>
+
     <main>
-        <div>
-            <h2>Cores e Cantos: A Alma Alada do Brasil</h2>
-            <p>Como notas musicais materializadas em penas e bicos, as aves brasileiras compõem a verdadeira alma alada do Brasil. Cada espécie, com sua paleta única e silhueta inconfundível, é um verso visual na poesia da biodiversidade. Das profundezas do Pantanal às copas da Mata Atlântica, elas são mais do que fauna; são fragmentos vivos da nossa identidade natural, um lembrete constante de que a beleza reside na diversidade e na liberdade do voo selvagem.</p>
-        </div>
-        <div>
-            <img src="aves-2.jpeg" alt="Nas profundezas das matas brasileiras, a vida se manifesta em explosões de cores e formas geométricas naturais. Mais do que meros habitantes da floresta, essas aves são as guardiãs de um ecossistema pulsante, carregando em suas penas o azul profundo dos rios e o laranja vivo dos frutos tropicais. Observá-las é testemunhar um espetáculo de adaptação e sobrevivência, onde cada traço e cada curva do bico contam a história milenar de uma biodiversidade que resiste e fascina sob a luz do sol equatorial.">
-        </div>
+        <section class="hero">
+            <img src="aves-5.jpeg" alt="Pavão colorido no Brasil" class="hero-image">
+            <div class="hero-text">
+                <h2>Cores, cantos e histórias da avifauna brasileira</h2>
+                <p>Do Pantanal à Amazônia, as aves do Brasil têm formas, voos e vozes que encantam e inspiram. Conheça algumas das espécies mais representativas e descubra por que elas fazem parte da nossa identidade natural.</p>
+            </div>
+        </section>
+
+        <section id="sobre" class="section-intro">
+            <h2>O Brasil e sua diversidade alada</h2>
+            <p>O Brasil abriga milhares de espécies de aves, muitas delas endêmicas e brilhantemente coloridas. Preservar seus habitats é preservar nossos cantos, florestas e rios, pois cada ave é uma peça viva de um ecossistema conectado.</p>
+        </section>
+
+        <section id="especies" class="card-grid">
+            <article class="bird-card">
+                <img src="aves-1.jpeg" alt="Tucano com bico colorido" class="bird-image">
+                <h3>Tucano</h3>
+                <p>O tucano é famoso pelo grande bico colorido e pela presença em florestas tropicais. Ele contribui para a dispersão de sementes e é símbolo da biodiversidade brasileira.</p>
+            </article>
+            <article class="bird-card">
+                <img src="aves-2.jpeg" alt="Arara azul em close-up" class="bird-image">
+                <h3>Arara Azul</h3>
+                <p>A arara azul é uma das aves mais emblemáticas do país. Sua plumagem vibrante e sua inteligência a tornam um ícone de proteção ambiental.</p>
+            </article>
+            <article class="bird-card">
+                <img src="aves-3.jpeg" alt="Beija-flor pairando sobre flor" class="bird-image">
+                <h3>Beija-flor</h3>
+                <p>Com voo rápido e aparência delicada, os beija-flores são polinizadores essenciais nas florestas e jardins do Brasil.</p>
+            </article>
+            <article class="bird-card">
+                <img src="aves-4.jpeg" alt="Sabiá-laranjeira pousado" class="bird-image">
+                <h3>Sabiá-laranjeira</h3>
+                <p>Conhecido pelo canto melodioso, o sabiá-laranjeira é um símbolo nacional de beleza sonora e faz parte do imaginário brasileiro.</p>
+            </article>
+        </section>
     </main>
-    <footer>
-        <ol>
-            <li><a href="https://www.google.com">GOOGLE</a></li&gt;
-        </ol>
+
+    <footer id="contato" class="site-footer">
+        <p>Projeto inspirado na fauna brasileira. Explore mais e preserve nossas aves.</p>
+        <p><a href="https://www.icmbio.gov.br/" target="_blank" rel="noopener noreferrer">Instituto Chico Mendes</a></p>
     </footer>
 </body>
 </html>
