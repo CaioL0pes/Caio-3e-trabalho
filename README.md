@@ -1,148 +1,51 @@
-# 🦅 Aves do Brasil - Cores e Cantos da Natureza
+🦅 Aves do Brasil - Cores e Cantos da Natureza
+Um site simples, responsivo e moderno dedicado a apresentar a biodiversidade das aves brasileiras, sua importância ecológica e algumas curiosidades.
 
-Um site profissional e responsivo dedicado à celebração da biodiversidade avifaunística brasileira. O projeto apresenta informações sobre espécies de aves, sua importância ecológica e curiosidades fascinantes sobre o mundo das aves.
 
-## 📋 Características
 
-- ✅ **Design Responsivo**: Funciona perfeitamente em dispositivos móveis, tablets e desktops
-- ✅ **Interface Moderna**: Utiliza gradientes, animações suaves e transições elegantes
-- ✅ **Acessibilidade**: Semântica HTML adequada e bom contraste de cores
-- ✅ **Performance**: Código otimizado e estrutura limpa
-- ✅ **Conteúdo Educativo**: Informações reais sobre aves brasileiras
-- ✅ **Navegação Intuitiva**: Menu principal com scroll suave
-- ✅ **SEO Friendly**: Meta tags e estrutura semântica
+🚀 Como Rodar o Projeto
+Baixe ou clone este repositório.
 
-## 🎨 Paleta de Cores
+Abra o arquivo index.html direto no seu navegador.
 
-- **Verde Primário**: `#2ecc71` - Cor principal, representa a natureza
-- **Verde Secundário**: `#27ae60` - Tons mais escuros
-- **Fundo Escuro**: `#1a1a2e` - Para o footer
-- **Fundo Claro**: `#f8f9fa` - Para o corpo da página
-- **Vermelho Acento**: `#e74c3c` - Para CTAs e destaques
+Se preferir usar um servidor local para testar:
 
-## 📁 Estrutura do Projeto
-
-```
-Caio-3e-trabalho/
-├── index.html              # Arquivo principal HTML
-├── css/
-│   └── styles.css         # Estilos completos
-├── js/
-│   └── script.js          # Funcionalidades JavaScript
-├── assets/                # Pasta para imagens e recursos
-│   └── aves-brasil.jpeg   # Imagem principal
-├── README.md              # Este arquivo
-└── LICENSE                # Licença do projeto
-```
-
-## 🚀 Como Usar
-
-1. **Clonar ou Baixar** o repositório
-2. **Abrir o arquivo** `index.html` em um navegador web
-3. Pronto! Não há dependências externas
-
-### Desenvolvimento Local
-
-Se quiser fazer alterações:
-
-```bash
-# Abrir com um servidor local (recomendado)
+Bash
 python -m http.server 8000
-# ou
-npx serve
+Depois, acesse http://localhost:8000 no navegador.
 
-# Então acesse: http://localhost:8000
-```
 
-## 📱 Seções da Página
 
-### 1. **Header (Cabeçalho)**
-- Logo e título do site
-- Menu de navegação principal
-- Sticky header (fica fixo ao scroll)
+📁 Estrutura de Arquivos
+Plaintext
+Caio-3e-trabalho/
+├── index.html          # Página principal
+├── css/
+│   └── styles.css     # Estilização e layout
+├── js/
+│   └── script.js      # Efeitos de scroll e interações
+└── assets/            # Imagens e recursos visuais
 
-### 2. **Hero Section**
-- Título principal e descrição
-- Botão CTA (Call To Action)
-- Fundo com gradiente e imagem
 
-### 3. **About (Sobre)**
-- Informações sobre aves brasileiras
-- Lista de benefícios ecológicos
-- Imagem/ícone ilustrativo
 
-### 4. **Espécies Principais**
-- 6 cards apresentando aves icônicas
-- Tags de categorização
-- Efeito hover com animação
+🎨 Paleta de Cores Utilizada
+Verde Principal (#2ecc71): Representa a natureza e florestas.
 
-### 5. **Curiosidades**
-- 3 cards com fatos interessantes
-- Design visual atraente
-- Informações educativas
+Fundo Escuro (#1a1a2e): Usado no rodapé para dar contraste.
 
-### 6. **Contato**
-- 3 cards com formas de contacto
-- Email, redes sociais e comunidade
-- Links para recursos externos
+Fundo Claro (#f8f9fa): Base limpa para leitura do corpo da página.
 
-### 7. **Footer**
-- Links organizados por categoria
-- Informações de contato
-- Créditos e copyright
-- Links para organizações parceiras
+Destaque (#e74c3c): Vermelho para botões e chamadas importantes.
 
-## 🎯 Funcionalidades JavaScript
 
-- ✅ **Scroll Suave**: Navegação com scroll smooth
-- ✅ **Animações ao Scroll**: Cards aparecem com animação ao rolar a página
-- ✅ **Menu Responsivo**: Suporte para menu mobile (preparado para expansão)
-- ✅ **Efeito ao Scroll**: Header muda de sombra ao scroll
 
-## 🔧 Personalizações Possíveis
+🛠️ O que tem no site?
+Cabeçalho Fixo: Menu que acompanha a rolagem da página.
 
-### Adicionar Imagens Reais
-Substitua os emojis nos `card-image` por:
-```html
-<img src="caminho/para/imagem.jpg" alt="Descrição" class="card-image">
-```
+Banner Principal (Hero): Apresentação do tema com botão de ação.
 
-### Mudança de Cores
-Edite as variáveis CSS em `css/styles.css`:
-```css
-:root {
-    --primary-color: #seu-verde;
-    --accent: #sua-cor;
-    /* ... */
-}
-```
+Seção Sobre: Informações sobre o impacto ecológico das aves.
 
-### Adicionar Mais Espécies
-Copie um card e modifique o conteúdo na seção de espécies.
+Galeria de Espécies: 6 cards com aves icônicas do Brasil e efeitos visuais ao passar o mouse.
 
-## 🌍 Links Úteis
-
-- [IBAMA - Instituto Brasileiro do Meio Ambiente](https://www.ibama.gov.br/)
-- [WWF Brasil](https://www.wwf.org.br/)
-- [Observatório A Passarada](https://www.observatorioapassarado.org.br/)
-
-## 📊 Compatibilidade
-
-- ✅ Chrome/Edge (v90+)
-- ✅ Firefox (v88+)
-- ✅ Safari (v14+)
-- ✅ Mobile browsers
-
-## 📄 Licença
-
-Este projeto está sob a licença especificada no arquivo `LICENSE`.
-
-## 👨‍💻 Desenvolvido Por
-
-Projeto educacional desenvolvido com paixão pela natureza e programação web.
-
----
-
-**Status**: ✅ Completado e Profissionalizado
-**Última Atualização**: Maio 2026
-**Versão**: 1.0
+Curiosidades e Contato: Seções informativas com links úteis.

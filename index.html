@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aves do Brasil</title>
+    <link rel="icon" href="icon.png" type="image/png">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -23,12 +24,21 @@
 
     <main>
         <section class="hero">
-            <img src="aves-5.jpeg" alt="Pavão colorido no Brasil" class="hero-image">
+            <img src="aves-brasil.jpg" alt="Pavão colorido no Brasil" class="hero-image">
             <div class="hero-text">
                 <h2>Cores, cantos e histórias da avifauna brasileira</h2>
                 <p>Do Pantanal à Amazônia, as aves do Brasil têm formas, voos e vozes que encantam e inspiram. Conheça algumas das espécies mais representativas e descubra por que elas fazem parte da nossa identidade natural.</p>
             </div>
         </section>
+
+        <div class="modal" id="main-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+            <div class="modal-backdrop" id="modal-backdrop"></div>
+            <div class="modal-content">
+                <button type="button" class="modal-close" id="close-modal" aria-label="Fechar modal">×</button>
+                <h2 id="modal-title">Imagem principal</h2>
+                <img src="aves-brasil.jpg" alt="Imagem ampliada das aves do Brasil" class="modal-image">
+            </div>
+        </div>
 
         <section id="sobre" class="section-intro">
             <h2>O Brasil e sua diversidade alada</h2>
@@ -37,22 +47,22 @@
 
         <section id="especies" class="card-grid">
             <article class="bird-card">
-                <img src="aves-1.jpeg" alt="Tucano com bico colorido" class="bird-image">
+                <img src="tucano.jpeg" alt="Tucano com bico colorido" class="bird-image">
                 <h3>Tucano</h3>
                 <p>O tucano é famoso pelo grande bico colorido e pela presença em florestas tropicais. Ele contribui para a dispersão de sementes e é símbolo da biodiversidade brasileira.</p>
             </article>
             <article class="bird-card">
-                <img src="aves-2.jpeg" alt="Arara azul em close-up" class="bird-image">
+                <img src="arara azul.png" alt="Arara azul em close-up" class="bird-image bird-image--arara">
                 <h3>Arara Azul</h3>
                 <p>A arara azul é uma das aves mais emblemáticas do país. Sua plumagem vibrante e sua inteligência a tornam um ícone de proteção ambiental.</p>
             </article>
             <article class="bird-card">
-                <img src="aves-3.jpeg" alt="Beija-flor pairando sobre flor" class="bird-image">
+                <img src="beija flor.png" alt="Beija-flor pairando sobre flor" class="bird-image bird-image--beija">
                 <h3>Beija-flor</h3>
                 <p>Com voo rápido e aparência delicada, os beija-flores são polinizadores essenciais nas florestas e jardins do Brasil.</p>
             </article>
             <article class="bird-card">
-                <img src="aves-4.jpeg" alt="Sabiá-laranjeira pousado" class="bird-image">
+                <img src="Sabia-laranjeira.jpg" alt="Sabiá-laranjeira pousado" class="bird-image">
                 <h3>Sabiá-laranjeira</h3>
                 <p>Conhecido pelo canto melodioso, o sabiá-laranjeira é um símbolo nacional de beleza sonora e faz parte do imaginário brasileiro.</p>
             </article>
@@ -63,5 +73,24 @@
         <p>Projeto inspirado na fauna brasileira. Explore mais e preserve nossas aves.</p>
         <p><a href="https://www.icmbio.gov.br/" target="_blank" rel="noopener noreferrer">Instituto Chico Mendes</a></p>
     </footer>
+
+    <script>
+        const closeModalButton = document.getElementById('close-modal');
+        const modal = document.getElementById('main-modal');
+        const backdrop = document.getElementById('modal-backdrop');
+
+        function toggleModal(open) {
+            modal.setAttribute('aria-hidden', open ? 'false' : 'true');
+            modal.classList.toggle('modal--visible', open);
+        }
+
+        closeModalButton.addEventListener('click', () => toggleModal(false));
+        backdrop.addEventListener('click', () => toggleModal(false));
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && modal.classList.contains('modal--visible')) {
+                toggleModal(false);
+            }
+        });
+    </script>
 </body>
 </html>
